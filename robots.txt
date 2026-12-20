@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wild-deck-legal.vercel.app/sitemap.xml
